@@ -2808,6 +2808,228 @@ window.JOURNAL_DATA = {
     }
    ],
    "id": "2026-11-23"
+  },
+  {
+   "date": "2026-11-26",
+   "titre": "Mise à jour du 26 novembre 2026",
+   "en_bref": "La croissance américaine est révisée nettement à la hausse (4,3 %) et l'inflation reste élevée : le dollar reste le plus fort. Les valeurs technologiques ont chuté et l'indice de peur VIX a touché 36 le 20 novembre. Les deux idées restent valables : USDCHF et GBPSEK.",
+   "resume": [
+    "Fait : la croissance américaine du 3e trimestre est révisée à 4,3 % (3,4 % en première estimation, 3,5 % attendu).",
+    "Fait : l'inflation PCE d'octobre monte de 0,3 % sur le mois hors énergie et alimentation, comme prévu, et atteint 3,3 % sur un an (3,2 % attendu). Le dollar a peu réagi.",
+    "Fait : l'inflation australienne atteint 4,9 % en octobre (4,7 à 4,8 % attendu). Le dollar australien a brièvement monté, puis est retombé sous 0,66 dollar américain, son plus bas de l'année.",
+    "Fait : le 20 novembre, les valeurs technologiques ont chuté (Nasdaq environ -5 %) et l'indice de peur VIX a fini à 36, son plus haut depuis avril 2025. Il est redescendu à 26 lundi.",
+    "Fait : trois navires ont été touchés près du détroit d'Ormuz lundi. Le pétrole Brent reste vers 91 dollars.",
+    "Mise à jour du modèle : l'inflation de septembre des dix pays est entrée dans les données. Les scores de base ont bougé (euro et dollar en hausse) ; mes ajustements sur l'inflation ont été réduits pour ne pas compter cet effet deux fois.",
+    "Scénarios : tensions qui durent (45 %), détente et pétrole plus bas (35 %), escalade avec l'Iran (20 %)."
+   ],
+   "confiance": "moyen",
+   "classement": [
+    {
+     "devise": "USD",
+     "score": 2.7,
+     "modele": 2.09,
+     "pourquoi": "Croissance du 3e trimestre révisée à 4,3 % et inflation toujours élevée : une hausse de la Fed le 9 décembre reste très attendue."
+    },
+    {
+     "devise": "EUR",
+     "score": 1.4,
+     "modele": 1.15,
+     "pourquoi": "L'inflation de la zone euro est au plus haut depuis plus de trois ans (4 %) : la BCE devrait monter ses taux le 17 décembre."
+    },
+    {
+     "devise": "GBP",
+     "score": 1.1,
+     "modele": 0.73,
+     "pourquoi": "Taux à 4 % et ventes au détail solides, mais l'inflation est sous la prévision de la Banque d'Angleterre."
+    },
+    {
+     "devise": "JPY",
+     "score": 0.8,
+     "modele": 0.29,
+     "pourquoi": "L'inflation japonaise est à son plus haut depuis un an et une hausse de taux le 18 décembre est très attendue. Le Japon menace d'intervenir vers 160 yens."
+    },
+    {
+     "devise": "CAD",
+     "score": 0.6,
+     "modele": 1.4,
+     "pourquoi": "Emplois en baisse et inflation de fond proche de 2 % : pause attendue de la Banque du Canada en décembre."
+    },
+    {
+     "devise": "AUD",
+     "score": 0.5,
+     "modele": 1.41,
+     "pourquoi": "L'inflation remonte à 4,9 %, mais le chômage à 4,9 % pèse davantage : le dollar australien est à son plus bas de l'année."
+    },
+    {
+     "devise": "NOK",
+     "score": 0.4,
+     "modele": 0.79,
+     "pourquoi": "Taux élevé (4,50 %), mais le pétrole recule pour la troisième semaine de suite, vers 92 dollars."
+    },
+    {
+     "devise": "NZD",
+     "score": -1.0,
+     "modele": -0.96,
+     "pourquoi": "Chômage élevé (5,7 %), mais une nouvelle hausse de taux reste possible."
+    },
+    {
+     "devise": "CHF",
+     "score": -2.5,
+     "modele": -3.01,
+     "pourquoi": "Taux à 0 %, le plus bas des dix pays, mais le franc sert de refuge pendant la chute des valeurs technologiques."
+    },
+    {
+     "devise": "SEK",
+     "score": -4.1,
+     "modele": -3.89,
+     "pourquoi": "La plus faible des dix devises cette année : taux bas, inflation très faible, et des épargnants suédois vendent la couronne pour acheter des actions américaines."
+    }
+   ],
+   "calendrier": [
+    {
+     "date": "26 nov. 23h30",
+     "evenement": "Inflation de Tokyo de novembre (prévisions divergentes)",
+     "devises": "JPY"
+    },
+    {
+     "date": "4 déc. 13h30",
+     "evenement": "Emploi américain de novembre",
+     "devises": "USD"
+    },
+    {
+     "date": "8 déc.",
+     "evenement": "Banque d'Australie (date à confirmer)",
+     "devises": "AUD"
+    },
+    {
+     "date": "9 déc.",
+     "evenement": "Fed (hausse attendue), Banque du Canada (pause attendue), banque de Nouvelle-Zélande",
+     "devises": "USD, CAD, NZD"
+    },
+    {
+     "date": "10 déc.",
+     "evenement": "Banque nationale suisse",
+     "devises": "CHF"
+    },
+    {
+     "date": "mi-déc.",
+     "evenement": "Banques de Suède et de Norvège (dates à confirmer)",
+     "devises": "SEK, NOK"
+    },
+    {
+     "date": "17-18 déc.",
+     "evenement": "BCE et Banque d'Angleterre le 17, Banque du Japon le 18",
+     "devises": "EUR, GBP, JPY"
+    },
+    {
+     "date": "En continu",
+     "evenement": "Détroit d'Ormuz, chute des valeurs technologiques, intervention possible du Japon vers 160 yens",
+     "devises": "NOK, CHF, JPY"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "Benzinga : inflation PCE et croissance révisée à 4,3 %",
+     "url": "https://www.benzinga.com/markets/economic-data/26/11/63619838/pce-inflation-october-gdp-second-estimate",
+     "date": "25/11/2026"
+    },
+    {
+     "titre": "FX Broker Trust : la croissance révisée, l'inflation de fond à 0,3 %",
+     "url": "https://www.fxbrokertrust.com/insights/us-q3-gdp-revised-up-to-43-october-core-pce-holds-at-03",
+     "date": "25/11/2026"
+    },
+    {
+     "titre": "FXStreet : inflation australienne à 4,9 %",
+     "url": "https://www.fxstreet.com/news/australia-cpi-seems-likely-to-pose-a-headache-for-the-rba-202611242030",
+     "date": "25/11/2026"
+    },
+    {
+     "titre": "FXStreet : le dollar australien au plus bas de l'année",
+     "url": "https://www.fxstreet.com/news/australian-dollar-extends-slide-below-06600-fresh-ytd-low-amid-rba-fed-divergence-202611250516",
+     "date": "25/11/2026"
+    },
+    {
+     "titre": "Yahoo Finance : le VIX au plus haut depuis 2025",
+     "url": "https://finance.yahoo.com/markets/options/articles/vix-hits-highest-level-since-212233067.html",
+     "date": "20/11/2026"
+    },
+    {
+     "titre": "CNBC : les marchés le 20 novembre",
+     "url": "https://www.cnbc.com/2026/11/19/stock-market-today-live-updates.html",
+     "date": "20/11/2026"
+    },
+    {
+     "titre": "FinanceFeeds : devises, inflation américaine et Ormuz",
+     "url": "https://financefeeds.com/global-fx-market-summary-hot-us-inflation-hormuz-tanker-risks-diverging-central-banks-25-november-2026/",
+     "date": "25/11/2026"
+    },
+    {
+     "titre": "FXStreet : le compte rendu de la Fed",
+     "url": "https://www.fxstreet.com/news/fed-minutes-set-to-provide-further-clues-on-the-central-banks-hiking-pace-202611181500",
+     "date": "18/11/2026"
+    },
+    {
+     "titre": "FXStreet : le dollar au plus haut depuis 19 mois",
+     "url": "https://www.fxstreet.com/news/10400-united-states-dollar-index-hits-fresh-19-month-high-on-feds-hawkish-undertone-202611190504",
+     "date": "19/11/2026"
+    },
+    {
+     "titre": "FXStreet : chômage australien à 4,9 %",
+     "url": "https://www.fxstreet.com/news/australia-unemployment-rate-expected-to-remain-at-47-202611182030",
+     "date": "19/11/2026"
+    },
+    {
+     "titre": "Forex.com : le dollar australien et la fin des hausses",
+     "url": "https://www.forex.com/en-us/news-and-analysis/australian-dollar-extends-slump-as-rba-rate-hikes-look-dead-and-buried/",
+     "date": "11/2026"
+    },
+    {
+     "titre": "BBN Times : inflation britannique à 3,6 %",
+     "url": "https://www.bbntimes.com/global-economy/uk-inflation-october-2026-bank-of-england",
+     "date": "18/11/2026"
+    },
+    {
+     "titre": "InvestingLive : ventes au détail britanniques",
+     "url": "https://investinglive.com/news/uk-october-retail-sales-0-7-vs-0-0-m-m-expected/",
+     "date": "20/11/2026"
+    },
+    {
+     "titre": "FXStreet : l'inflation japonaise et le yen",
+     "url": "https://www.fxstreet.com/analysis/the-japanese-yen-gains-as-japans-inflation-hits-its-highest-since-november-2025-202611201713",
+     "date": "20/11/2026"
+    },
+    {
+     "titre": "ActionForex : activité de la zone euro en novembre",
+     "url": "https://www.actionforex.com/live-comments/661769-eurozone-pmi-holds-steady-as-german-growth-hits-four-year-high-france-slumps-further/",
+     "date": "23/11/2026"
+    },
+    {
+     "titre": "TMGM : activité britannique en novembre",
+     "url": "https://www.tmgm.com/en-in/analysis/market-news/article/united-kingdom-flash-sp-global-services-pmi-unexpectedly-drops-to-52-in-november-202611230933",
+     "date": "23/11/2026"
+    },
+    {
+     "titre": "CNBC : le pétrole et Ormuz",
+     "url": "https://cnbc.com/2026/11/20/oil-wti-brent-hormuz.html",
+     "date": "20/11/2026"
+    },
+    {
+     "titre": "Sweden Herald : la couronne, pire devise du G10",
+     "url": "https://swedenherald.com/article/swedish-krona-has-fallen-nearly-10-against-the-us-dollar-this-year-worst-among-g10-currencies",
+     "date": "11/2026"
+    },
+    {
+     "titre": "FXStreet : la semaine à venir",
+     "url": "https://www.fxstreet.com/analysis/forecasting-the-upcoming-week-its-pmi-week-along-with-more-us-inflation-202611201835",
+     "date": "20/11/2026"
+    },
+    {
+     "titre": "InvestingLive : la semaine du 23 au 27 novembre",
+     "url": "https://investinglive.com/forex/market-outlook-for-the-week-of-23rd-27th-november/",
+     "date": "11/2026"
+    }
+   ],
+   "id": "2026-11-26"
   }
  ],
  "idees": [
@@ -3202,7 +3424,7 @@ window.JOURNAL_DATA = {
    "cree_le": "2026-11-23T11:00:00Z",
    "analyse_id": "2026-11-23",
    "paire": "GBPSEK",
-   "ecart": 5.3,
+   "ecart": 5.22,
    "statut": "idee",
    "source": "analyse",
    "suit_modele": true,
@@ -3219,7 +3441,7 @@ window.JOURNAL_DATA = {
    "cree_le": "2026-11-23T11:00:00Z",
    "analyse_id": "2026-11-23",
    "paire": "USDCHF",
-   "ecart": 4.88,
+   "ecart": 5.2,
    "statut": "idee",
    "source": "analyse",
    "suit_modele": true,
