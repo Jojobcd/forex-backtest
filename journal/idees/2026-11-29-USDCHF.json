@@ -1,0 +1,16 @@
+{
+ "sens": "ACHAT",
+ "forte": "USD",
+ "faible": "CHF",
+ "confiance": "moyenne",
+ "these": "Le dollar est le plus fort du classement : croissance forte, inflation élevée et hausse de la Fed presque certaine le 9 décembre. Le franc a le taux le plus bas des dix pays (0 %).",
+ "catalyseurs": "Emploi américain le 4 décembre à 13h30 (GMT), Fed le 9 décembre, banque suisse le 10 décembre.",
+ "invalidation": "Un emploi américain très faible, une hausse de la Fed sans promesse pour la suite, ou une nouvelle panique sur les marchés qui ferait monter le franc.",
+ "cree_le": "2026-11-29T10:00:00Z",
+ "analyse_id": "2026-11-29",
+ "paire": "USDCHF",
+ "ecart": 5.2,
+ "statut": "idee",
+ "source": "analyse",
+ "suit_modele": true
+}

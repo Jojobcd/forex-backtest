@@ -3030,6 +3030,177 @@ window.JOURNAL_DATA = {
     }
    ],
    "id": "2026-11-26"
+  },
+  {
+   "date": "2026-11-29",
+   "titre": "Semaine du 29 novembre 2026",
+   "en_bref": "Le dollar reste le plus fort avant la décision de la Fed du 9 décembre, et la couronne suédoise la plus faible. Le pétrole remonte vers 96 dollars : de nouvelles mines ont touché des pétroliers et le trafic par Ormuz reste très faible. Semaine chargée : inflation de la zone euro mardi, emploi américain vendredi. Les deux idées restent valables : USDCHF et GBPSEK.",
+   "resume": [
+    "Fait : l'inflation de Tokyo atteint 2,9 % hors produits frais en novembre (3 % attendu), son plus haut depuis 16 mois. Le yen a été la plus faible des devises cette semaine, près de 160 pour un dollar.",
+    "Fait : le dollar canadien a été le plus fort des devises cette semaine, porté par la remontée du pétrole. Le franc suisse a profité d'une journée de forte peur.",
+    "Fait : le pétrole Brent remonte vers 96 dollars, sa première hausse hebdomadaire en quatre semaines. L'Iran dit que des pétroliers ont touché des mines près d'Ormuz, où le trafic est d'environ 9 % de son niveau d'avant-guerre.",
+    "Correction : le 23 novembre, j'avais jugé une détente plus probable sur la foi d'un seul article qui disait le trafic d'Ormuz revenu près de la normale. C'était faux : je ramène la détente à 25 %.",
+    "Fait : l'indice de peur VIX reste vers 27, après un pic à 36 le 20 novembre.",
+    "Scénarios : tensions qui durent (50 %), détente et pétrole plus bas (25 %), escalade avec l'Iran (25 %)."
+   ],
+   "confiance": "moyen",
+   "classement": [
+    {
+     "devise": "USD",
+     "score": 2.7,
+     "modele": 2.09,
+     "pourquoi": "Croissance forte (4,3 % au 3e trimestre) et inflation élevée : une hausse de la Fed le 9 décembre est presque certaine."
+    },
+    {
+     "devise": "EUR",
+     "score": 1.2,
+     "modele": 1.15,
+     "pourquoi": "Inflation au plus haut depuis plus de trois ans : la BCE devrait monter ses taux le 17 décembre."
+    },
+    {
+     "devise": "GBP",
+     "score": 1.1,
+     "modele": 0.73,
+     "pourquoi": "Taux à 4 % et ventes au détail solides, mais l'inflation est sous la prévision de la Banque d'Angleterre."
+    },
+    {
+     "devise": "CAD",
+     "score": 0.9,
+     "modele": 1.4,
+     "pourquoi": "Le pétrole remonte, mais l'emploi canadien reste faible. Décision de la Banque du Canada le 9 décembre."
+    },
+    {
+     "devise": "AUD",
+     "score": 0.7,
+     "modele": 1.41,
+     "pourquoi": "Chômage et inflation tous deux à 4,9 % : la banque d'Australie ne sait plus dans quel sens aller."
+    },
+    {
+     "devise": "JPY",
+     "score": 0.6,
+     "modele": 0.29,
+     "pourquoi": "L'inflation de Tokyo est au plus haut depuis 16 mois et une hausse de taux en décembre est attendue, mais le yen reste près de 160 pour un dollar."
+    },
+    {
+     "devise": "NOK",
+     "score": 0.6,
+     "modele": 0.79,
+     "pourquoi": "Taux élevé (4,50 %) et pétrole qui remonte vers 96 dollars."
+    },
+    {
+     "devise": "NZD",
+     "score": -1.1,
+     "modele": -0.96,
+     "pourquoi": "Chômage élevé ; décision de la banque centrale le 9 décembre."
+    },
+    {
+     "devise": "CHF",
+     "score": -2.5,
+     "modele": -3.01,
+     "pourquoi": "Taux à 0 %, le plus bas des dix pays, mais le franc sert de refuge quand les marchés ont peur."
+    },
+    {
+     "devise": "SEK",
+     "score": -4.1,
+     "modele": -3.89,
+     "pourquoi": "Taux bas, inflation très faible : la plus faible des dix devises cette année."
+    }
+   ],
+   "calendrier": [
+    {
+     "date": "30 nov. 13h30",
+     "evenement": "Croissance canadienne du 3e trimestre (0,3 % sur le trimestre en estimation avancée)",
+     "devises": "CAD"
+    },
+    {
+     "date": "1er déc. 10h00",
+     "evenement": "Inflation de la zone euro de novembre (3,9 % attendu, une seule source)",
+     "devises": "EUR"
+    },
+    {
+     "date": "1er déc. 15h00",
+     "evenement": "Indice ISM de l'industrie américaine",
+     "devises": "USD"
+    },
+    {
+     "date": "2-3 déc.",
+     "evenement": "Croissance australienne, inflation suisse (dates et consensus à confirmer)",
+     "devises": "AUD, CHF"
+    },
+    {
+     "date": "4 déc. 13h30",
+     "evenement": "Emploi américain de novembre (environ 90 000 attendus)",
+     "devises": "USD"
+    },
+    {
+     "date": "9 déc.",
+     "evenement": "Fed (hausse attendue), Banque du Canada, banque de Nouvelle-Zélande",
+     "devises": "USD, CAD, NZD"
+    },
+    {
+     "date": "10 déc.",
+     "evenement": "Banque nationale suisse",
+     "devises": "CHF"
+    },
+    {
+     "date": "17-18 déc.",
+     "evenement": "BCE et Banque d'Angleterre le 17, Banque du Japon le 18",
+     "devises": "EUR, GBP, JPY"
+    },
+    {
+     "date": "En continu",
+     "evenement": "Détroit d'Ormuz, valeurs technologiques, intervention possible du Japon vers 160 yens",
+     "devises": "NOK, CAD, CHF, JPY"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "InvestingLive : l'inflation de Tokyo au plus haut depuis 16 mois",
+     "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/",
+     "date": "27/11/2026"
+    },
+    {
+     "titre": "Babypips : bilan de la semaine du 23 au 27 novembre",
+     "url": "https://www.babypips.com/analysis/forex-weekly-recap-aussie-cpi-us-pce-gdp-major-currencies-november-23-27-2026",
+     "date": "27/11/2026"
+    },
+    {
+     "titre": "Finwire : bilan de la semaine",
+     "url": "https://finwire.io/news/forex-news/premium-weekly-recap-nov-23-to-27-2026",
+     "date": "27/11/2026"
+    },
+    {
+     "titre": "CNBC : mines près d'Ormuz",
+     "url": "https://www.cnbc.com/amp/2026/11/26/oil-wti-brent-hormuz-iran-saudi-arabia.html",
+     "date": "26/11/2026"
+    },
+    {
+     "titre": "Pomegra : deux pétroliers touchés, Brent vers 96 dollars",
+     "url": "https://pomegra.io/news/hormuz-mines-iran-says-two-tankers-hit-brent-near-96",
+     "date": "27/11/2026"
+    },
+    {
+     "titre": "Straits.live : état du détroit d'Ormuz",
+     "url": "https://straits.live/",
+     "date": "29/11/2026"
+    },
+    {
+     "titre": "FXTribune : emploi américain et inflation de la zone euro",
+     "url": "https://fxtribune.com/news/us-jobs-report-euro-inflation-week-ahead",
+     "date": "11/2026"
+    },
+    {
+     "titre": "ActionForex : la semaine à venir",
+     "url": "https://www.actionforex.com/contributors/fundamental-analysis/662125-economics-week-ahead-35/",
+     "date": "11/2026"
+    },
+    {
+     "titre": "Refdesk : croissance canadienne le 30 novembre",
+     "url": "https://refdesk.ca/blog/gdp-november-30-jobs-december-4-bank-of-canada-december-9-week-ahead-households-guide",
+     "date": "11/2026"
+    }
+   ],
+   "id": "2026-11-29"
   }
  ],
  "idees": [
@@ -3425,9 +3596,11 @@ window.JOURNAL_DATA = {
    "analyse_id": "2026-11-23",
    "paire": "GBPSEK",
    "ecart": 5.22,
-   "statut": "idee",
+   "statut": "ecarte",
    "source": "analyse",
    "suit_modele": true,
+   "date_sortie": "2026-11-29",
+   "note": "Reconduite dans l'analyse du 29 novembre.",
    "id": "2026-11-23-GBPSEK"
   },
   {
@@ -3442,10 +3615,46 @@ window.JOURNAL_DATA = {
    "analyse_id": "2026-11-23",
    "paire": "USDCHF",
    "ecart": 5.2,
+   "statut": "ecarte",
+   "source": "analyse",
+   "suit_modele": true,
+   "date_sortie": "2026-11-29",
+   "note": "Reconduite dans l'analyse du 29 novembre.",
+   "id": "2026-11-23-USDCHF"
+  },
+  {
+   "sens": "ACHAT",
+   "forte": "GBP",
+   "faible": "SEK",
+   "confiance": "moyenne",
+   "these": "La Grande-Bretagne a un taux deux fois plus élevé que la Suède (4 % contre 2 %). La couronne suédoise est la plus faible des dix devises cette année et souffre quand les marchés ont peur.",
+   "catalyseurs": "Banque de Suède et Banque d'Angleterre à la mi-décembre.",
+   "invalidation": "Une Banque d'Angleterre qui écarte toute nouvelle hausse, ou une remontée nette de l'inflation suédoise.",
+   "cree_le": "2026-11-29T10:00:00Z",
+   "analyse_id": "2026-11-29",
+   "paire": "GBPSEK",
+   "ecart": 5.22,
    "statut": "idee",
    "source": "analyse",
    "suit_modele": true,
-   "id": "2026-11-23-USDCHF"
+   "id": "2026-11-29-GBPSEK"
+  },
+  {
+   "sens": "ACHAT",
+   "forte": "USD",
+   "faible": "CHF",
+   "confiance": "moyenne",
+   "these": "Le dollar est le plus fort du classement : croissance forte, inflation élevée et hausse de la Fed presque certaine le 9 décembre. Le franc a le taux le plus bas des dix pays (0 %).",
+   "catalyseurs": "Emploi américain le 4 décembre à 13h30 (GMT), Fed le 9 décembre, banque suisse le 10 décembre.",
+   "invalidation": "Un emploi américain très faible, une hausse de la Fed sans promesse pour la suite, ou une nouvelle panique sur les marchés qui ferait monter le franc.",
+   "cree_le": "2026-11-29T10:00:00Z",
+   "analyse_id": "2026-11-29",
+   "paire": "USDCHF",
+   "ecart": 5.2,
+   "statut": "idee",
+   "source": "analyse",
+   "suit_modele": true,
+   "id": "2026-11-29-USDCHF"
   }
  ]
 };

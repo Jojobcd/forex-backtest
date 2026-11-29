@@ -1,0 +1,16 @@
+{
+ "sens": "ACHAT",
+ "forte": "GBP",
+ "faible": "SEK",
+ "confiance": "moyenne",
+ "these": "La Grande-Bretagne a un taux deux fois plus élevé que la Suède (4 % contre 2 %). La couronne suédoise est la plus faible des dix devises cette année et souffre quand les marchés ont peur.",
+ "catalyseurs": "Banque de Suède et Banque d'Angleterre à la mi-décembre.",
+ "invalidation": "Une Banque d'Angleterre qui écarte toute nouvelle hausse, ou une remontée nette de l'inflation suédoise.",
+ "cree_le": "2026-11-29T10:00:00Z",
+ "analyse_id": "2026-11-29",
+ "paire": "GBPSEK",
+ "ecart": 5.22,
+ "statut": "idee",
+ "source": "analyse",
+ "suit_modele": true
+}

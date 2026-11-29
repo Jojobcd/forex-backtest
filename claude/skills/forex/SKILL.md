@@ -37,6 +37,9 @@ Donner ce bilan à l'utilisateur sans l'enjoliver : séparer ce qui reprenait le
    ne suffit pas à prévoir un ton prudent. Erreur faite deux fois : ne pas parier contre ce penchant sans fait nouveau.
 3. (27-28/10/2026, Iran) Ne pas changer les probabilités des scénarios sur les titres d'une seule journée : attendre un fait
    (accord signé, frappe confirmée).
+   Complément (23-29/11/2026) : un « fait » rapporté par une seule source n'en est pas un. Le 23/11, j'ai monté la détente
+   à 35 % parce qu'un article disait le trafic d'Ormuz revenu près de la normale ; les suivis du détroit montraient environ
+   9 % du trafic d'avant-guerre, et le pétrole est remonté. Vérifier ce genre de chiffre sur un outil de suivi dédié.
 4. (28/10/2026, Fed ; 29/10/2026, croissance américaine) Chaque tableau de réaction a une ligne du milieu
    (« ton partagé » pour une banque centrale, « proche du consensus » pour un chiffre) : c'est souvent ce qui arrive.
    Le 29/10, le tableau sur la croissance américaine n'en avait pas, et le chiffre (3,4 %) est tombé entre les deux lignes.
