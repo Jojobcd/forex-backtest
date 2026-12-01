@@ -159,6 +159,37 @@ STYLE DU JOURNAL : il doit être compris par quelqu'un qui ne trade pas.
 Phrases courtes, mots simples, pas de jargon (ou expliqué dans la phrase). Écrire « la banque centrale a monté ses taux » plutôt que « hawkish hike ».
 Les champs `pourquoi`, `these`, `catalyseurs` et `invalidation` font une à trois phrases.
 
+## Étape 7 — Publication en ligne (automatique)
+
+Le journal est en ligne sur https://jojobcd.github.io/forex-backtest/ (GitHub Pages, branche main) : un ami de
+l'utilisateur le suit. Après chaque analyse ou mise à jour écrite dans le journal, publier SANS redemander :
+1. Commit avec l'identité `Jojobcd <123970522+Jojobcd@users.noreply.github.com>`, sans aucune ligne Co-Authored-By.
+2. Vérifier avant l'envoi : `git log origin/main..HEAD --format=%B | grep -ci co-authored` doit donner 0, et
+   `git diff --name-only origin/main..HEAD` ne doit contenir aucune sauvegarde de trades (`journal_forex_sauvegarde_*`),
+   aucun `.env`, clé ou secret. Si une vérification échoue : ne pas envoyer, corriger, prévenir l'utilisateur.
+3. `git push origin main`, puis vérifier une à deux minutes après que `journal/donnees.js` en ligne contient la date
+   de la nouvelle analyse. Dire à l'utilisateur que la version en ligne est à jour (ou qu'elle ne l'est pas encore).
+En mode avant, rien n'est écrit dans le journal, donc rien à publier.
+
+## Règles d'évolution de l'outil (accord de l'utilisateur, 01/12/2026)
+
+L'outil s'améliore en restant dans la logique de la méthode. Deux catégories :
+
+**Je peux le faire seul, en le signalant dans le compte rendu :**
+- ajouter ou compléter une leçon après une prévision fausse (étape 0) ;
+- les ajustements de la semaine, les fichiers `taux_manuels.json` et les vérifications de données ;
+- corriger un bug de l'outil qui ne change pas la méthode (exemple : le signal qui utilisait un mois incomplet) ;
+- améliorer la présentation du journal ou des rapports sans changer les chiffres.
+
+**Il faut l'accord de l'utilisateur AVANT de le faire (proposer, expliquer, chiffrer avec le backtest, attendre) :**
+- changer les poids des facteurs, ajouter ou retirer un facteur, changer leur calcul ;
+- changer les règles de sélection des paires (seuil d'écart, paires évitées, filtre de fiabilité) ;
+- remplacer ou mélanger le modèle (régression, LSTM, autre) ;
+- ajouter une source de données, toucher au backtest de façon à modifier ses résultats ;
+- tout ce qui touche aux trades de l'utilisateur ou de son ami, ou à des données personnelles ;
+- supprimer quoi que ce soit, ou modifier la configuration GitHub (visibilité, Pages, alertes).
+En cas de doute, classer dans la deuxième catégorie.
+
 ## Mode avant (argument « avant », éventuellement suivi d'une publication : « avant », « avant inflation britannique »)
 
 Objectif : donner un avis AVANT une ou plusieurs publications, sans refaire toute l'analyse.
