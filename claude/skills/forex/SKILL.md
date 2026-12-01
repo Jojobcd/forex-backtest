@@ -170,6 +170,26 @@ STYLE DU JOURNAL : il doit être compris par quelqu'un qui ne trade pas.
 Phrases courtes, mots simples, pas de jargon (ou expliqué dans la phrase). Écrire « la banque centrale a monté ses taux » plutôt que « hawkish hike ».
 Les champs `pourquoi`, `these`, `catalyseurs` et `invalidation` font une à trois phrases.
 
+## Étape 6 bis — Mes prévisions de la semaine (OBLIGATOIRE, demande de l'utilisateur du 01/12/2026)
+
+Le journal a une partie « Mes prévisions de la semaine », lue dans `journal/previsions/<AAAA-MM-JJ du lundi>.json` :
+`{semaine, titre, mis_a_jour, note, annonces:[{date, heure, evenement, devises, attendu, precedent, dans_le_prix,
+avis, prevision, probabilite, confiance, scenarios:[{si, effet}], pour_toi, resultat, verdict, explication}]}`.
+
+1. Analyse de la semaine : créer le fichier de la semaine avec TOUTES les annonces à fort impact (banques centrales,
+   emploi, inflation, croissance des dix pays). Pour chacune : ce qui est attendu (leçon 8 : deux sources, sinon le dire),
+   le précédent, ce qui est déjà dans les prix, mon avis, UNE prévision claire même imparfaite avec ses chances en %
+   (50 à 75 %, jamais 100 %) et la confiance, le tableau « si… alors… » avec la ligne du milieu au consensus exact
+   (leçons 4, 5, 7), et l'effet sur les idées en cours. Sans consensus fiable : seulement le sens du risque, sans seuils.
+2. Mises à jour en cours de semaine et mode avant : ajouter les annonces manquantes AVANT leur publication, et remplir
+   `resultat`, `verdict` (« juste », « moitie », « faux ») et `explication` pour celles qui sont sorties. Ne jamais
+   réécrire un avis après la publication : seuls résultat, verdict et explication s'ajoutent. Une annonce sans avis
+   écrit avant n'est pas jugée (le dire dans `note`).
+3. Verdict : « juste » si la prévision ou la ligne du tableau qui s'est produite était la bonne ; « moitie » si le chiffre
+   ou la réaction était bon mais pas l'autre, ou si le cas réel n'était pas prévu ; « faux » sinon. Être sévère.
+4. L'étape 0 (bilan) s'appuie sur ces fichiers ; chaque « faux » est expliqué et peut donner une leçon.
+5. Lancer `journal/maj_donnees.py` (il lit aussi `previsions/`) ; si `journal.html` change, relancer `construire_local.py`.
+
 ## Étape 7 — Publication en ligne (automatique)
 
 Le journal est en ligne sur https://jojobcd.github.io/forex-backtest/ (GitHub Pages, branche main) : un ami de
@@ -180,7 +200,7 @@ l'utilisateur le suit. Après chaque analyse ou mise à jour écrite dans le jou
    aucun `.env`, clé ou secret. Si une vérification échoue : ne pas envoyer, corriger, prévenir l'utilisateur.
 3. `git push origin main`, puis vérifier une à deux minutes après que `journal/donnees.js` en ligne contient la date
    de la nouvelle analyse. Dire à l'utilisateur que la version en ligne est à jour (ou qu'elle ne l'est pas encore).
-En mode avant, rien n'est écrit dans le journal, donc rien à publier.
+En mode avant, seules les prévisions changent : les publier aussi.
 
 ## Règles d'évolution de l'outil (accord de l'utilisateur, 01/12/2026)
 
@@ -219,7 +239,8 @@ Objectif : donner un avis AVANT une ou plusieurs publications, sans refaire tout
    - Tableau à 3 lignes : « au-dessus de X », « autour de Y », « sous Z », avec l'effet probable sur la devise.
      Pour une banque centrale, ajouter la ligne « ton partagé » (leçon 4).
    - Effet sur les idées en cours et sur les trades ouverts de l'utilisateur, et ce qu'il doit faire (souvent : rien).
-5. Terminer par un résumé d'une ou deux phrases et les sources datées. Ne rien écrire dans le journal en mode avant.
+5. Terminer par un résumé d'une ou deux phrases et les sources datées. En mode avant, écrire uniquement dans
+   `journal/previsions/` (étape 6 bis), puis publier (étape 7) ; ne pas toucher aux analyses ni aux idées.
 6. Rappeler qu'il faut relancer « /forex <devise> » APRÈS la publication pour intégrer le vrai chiffre.
 
 ## Mode backtest

@@ -9,7 +9,8 @@ def load(d):
         x = json.loads(f.read_text(encoding="utf-8"))
         x = x.get("data", x); x["id"] = x.get("id", f.stem); out.append(x)
     return out
-data = {"analyses": load("analyses"), "idees": load("idees")}
+data = {"analyses": load("analyses"), "idees": load("idees"),
+        "previsions": load("previsions") if (H / "previsions").is_dir() else []}
 (H / "donnees.js").write_text("/* Généré par maj_donnees.py : ne pas modifier à la main. */\nwindow.JOURNAL_DATA = "
                               + json.dumps(data, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
-print(len(data["analyses"]), "analyse(s),", len(data["idees"]), "idée(s)")
+print(len(data["analyses"]), "analyse(s),", len(data["idees"]), "idée(s),", len(data["previsions"]), "semaine(s) de prévisions")

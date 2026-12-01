@@ -77,6 +77,11 @@ details{background:var(--surface);border:1px solid var(--line);border-radius:14p
 summary{cursor:pointer;font:600 16px var(--f-display)}
 .gloss{display:grid;grid-template-columns:minmax(110px,170px) 1fr;gap:10px 16px;margin-top:12px;font-size:15px}.gloss dt{color:var(--ink);font-weight:700}.gloss dd{color:var(--ink2)}
 ul.clean{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.ann{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:8px}.ann.first{border-top:none;padding-top:0}
+.ann .top{align-items:baseline;flex-wrap:wrap;gap:8px}.ann p{margin:0}
+.scen{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+.scen>div{padding:7px 10px;border-bottom:1px solid var(--line)}.scen>div:nth-last-child(-n+2){border-bottom:none}.scen>.h{background:var(--bg);font-weight:600;color:var(--ink2)}
+.res{background:var(--bg);border-radius:10px;padding:10px 12px}
 .cal{display:flex;flex-direction:column;gap:0}.cal div{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}.cal div:last-child{border-bottom:none}
 .confirm{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px;padding:10px;border-radius:8px;background:var(--loss-soft)}
 @media (max-width:560px){.mrow,.scale{grid-template-columns:110px 1fr 70px}.gloss{grid-template-columns:1fr}.gloss dt{margin-top:6px}}
@@ -113,6 +118,12 @@ ul.clean{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
   <section aria-labelledby="h-analyse">
     <h2 id="h-analyse">La dernière analyse</h2>
     <div id="analyse"><p class="empty">La première analyse hebdomadaire apparaîtra ici. Elle est ajoutée par Claude après chaque point de la semaine.</p></div>
+  </section>
+
+  <section aria-labelledby="h-prev">
+    <h2 id="h-prev">Mes prévisions de la semaine</h2>
+    <p class="lead">Avant chaque annonce importante de la semaine, l'analyse donne son avis et une prévision, même imparfaite, avec ses chances d'être juste. Après l'annonce, le vrai résultat est ajouté avec un verdict : juste, à moitié ou faux. Le score dit si ces prévisions méritent votre confiance.</p>
+    <div id="prev"><p class="empty">Les prévisions apparaîtront avec la prochaine analyse.</p></div>
   </section>
 
   <section aria-labelledby="h-meteo">
@@ -333,7 +344,37 @@ function renderLists(){
     return `<div class="card"><h3>${title}</h3><p class="small">${desc}</p><b class="${n?(tot>=0?"pos":"neg"):""}">${n?fmtR(tot/n)+" par trade":"—"}</b><p class="small">${n} trade${n>1?"s":""} terminé${n>1?"s":""}${n?` · ${fmtP(arr.filter(t=>t.R>0).length/n)} gagnants`:""}</p></div>`};
   $("cmp").innerHTML=grp(done.filter(t=>t.sm===true),"Avec le classement","Achat de la monnaie la mieux notée")+grp(done.filter(t=>t.sm===false),"Contre le classement","Achat de la monnaie la moins bien notée");
 }
-function render(){renderBilan();renderAnalyse();renderLists()}
+function renderPrevisions(){
+  const el=$("prev"); const P=[...((window.JOURNAL_DATA||{}).previsions||[])].sort((a,b)=>String(b.semaine).localeCompare(String(a.semaine)));
+  if(!P.length) return;
+  const V={juste:["gain","Juste"],moitie:["warn","À moitié"],faux:["loss","Faux"]};
+  const jug=P.flatMap(p=>p.annonces||[]).filter(x=>V[x.verdict]);
+  const pts=jug.reduce((s,x)=>s+(x.verdict==="juste"?1:x.verdict==="moitie"?0.5:0),0);
+  const nb=n=>String(n).replace(".",",");
+  const one=(x,i)=>{
+    const v=V[x.verdict]; const pill=v?`<span class="pill ${v[0]}">${v[1]}</span>`:`<span class="pill mute">À venir</span>`;
+    const att=[x.attendu&&`Attendu : ${esc(x.attendu)}`,x.precedent&&`Précédent : ${esc(x.precedent)}`,x.dans_le_prix&&`Déjà dans les prix : ${esc(x.dans_le_prix)}`].filter(Boolean).join(" · ");
+    const sc=(x.scenarios||[]).length?`<div class="scen"><div class="h">Si…</div><div class="h">Effet probable</div>${x.scenarios.map(s=>`<div>${esc(s.si)}</div><div>${esc(s.effet)}</div>`).join("")}</div>`:"";
+    return `<div class="ann${i===0?" first":""}">
+      <div class="top"><span><span class="mono">${esc(x.date||"")}${x.heure?" "+esc(x.heure):""}</span> <b>${esc(x.evenement)}</b>${x.devises?` <span class="small">(${esc(x.devises)})</span>`:""}</span>${pill}</div>
+      ${att?`<p class="small">${att}</p>`:""}
+      ${x.avis?`<p><b>Mon avis :</b> ${esc(x.avis)}</p>`:""}
+      ${x.prevision?`<p><b>Ma prévision :</b> ${esc(x.prevision)}${x.probabilite?` <span class="pill">${x.probabilite} % de chances</span>`:""}${x.confiance?` <span class="pill mute">confiance ${esc(x.confiance)}</span>`:""}</p>`:""}
+      ${sc}
+      ${x.pour_toi?`<p class="small"><b>Pour les idées en cours :</b> ${esc(x.pour_toi)}</p>`:""}
+      ${x.resultat?`<div class="res"><p><b>Résultat :</b> ${esc(x.resultat)}</p>${x.explication?`<p class="small" style="margin-top:6px">${esc(x.explication)}</p>`:""}</div>`:""}
+    </div>`;
+  };
+  const week=p=>`<div class="card" style="gap:14px">
+    <div class="top"><h3>${esc(p.titre||"Semaine du "+fdate(p.semaine))}</h3>${p.mis_a_jour?`<span class="pill mute">mis à jour le ${fdate(p.mis_a_jour)}</span>`:""}</div>
+    ${p.note?`<p class="small">${esc(p.note)}</p>`:""}
+    ${(p.annonces||[]).map(one).join("")}
+  </div>`;
+  el.innerHTML=(jug.length?`<p class="plain" style="margin:0 0 14px">Score depuis le début : <b>${nb(pts)} sur ${jug.length}</b> prévisions jugées (${Math.round(100*pts/jug.length)} %). Une prévision « à moitié » compte pour un demi-point.</p>`:"")
+    +week(P[0])
+    +(P.length>1?`<details style="margin-top:14px"><summary>Semaines précédentes (${P.length-1})</summary><div style="display:flex;flex-direction:column;gap:14px;margin-top:12px">${P.slice(1).map(week).join("")}</div></details>`:"");
+}
+function render(){renderBilan();renderAnalyse();renderPrevisions();renderLists()}
 
 function persist(){
   try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){const st=$("status");st.hidden=false;st.textContent="Ce navigateur refuse d'enregistrer les données. Les changements seront perdus à la fermeture : téléchargez une sauvegarde."}

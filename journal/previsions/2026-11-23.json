@@ -1,0 +1,46 @@
+{
+ "semaine": "2026-11-23",
+ "titre": "Semaine du 23 au 27 novembre 2026",
+ "mis_a_jour": "2026-11-29",
+ "note": "Avis écrits le 23 novembre dans le compte rendu de la semaine, recopiés ici sans changement. Les chances en pourcentage n'étaient pas encore données à l'époque.",
+ "annonces": [
+  {
+   "date": "25 nov.",
+   "heure": "00h30",
+   "evenement": "Inflation australienne d'octobre",
+   "devises": "AUD",
+   "attendu": "pas de consensus trouvé",
+   "precedent": "4,3 % en septembre",
+   "avis": "Une inflation forte avec un chômage en hausse met la banque d'Australie dans une position difficile. Le dollar australien dépend surtout de l'emploi en ce moment.",
+   "pour_toi": "Aucune idée en cours sur le dollar australien.",
+   "resultat": "4,9 % (4,7 à 4,8 % attendu). Le dollar australien n'a monté qu'un instant, puis il est tombé à son plus bas de l'année.",
+   "verdict": "juste",
+   "explication": "Le marché a bien retenu la faiblesse de l'emploi plutôt que l'inflation."
+  },
+  {
+   "date": "25 nov.",
+   "heure": "13h30",
+   "evenement": "Inflation PCE d'octobre et croissance américaine (2e estimation)",
+   "devises": "USD",
+   "attendu": "+0,3 % sur le mois hors énergie et alimentation (une seule source)",
+   "dans_le_prix": "hausse de la Fed le 9 décembre presque certaine",
+   "avis": "Risque plutôt à la baisse pour le dollar : la hausse de décembre est déjà dans les prix, donc un chiffre faible le ferait plus reculer qu'un chiffre fort ne le ferait monter.",
+   "prevision": "Si le chiffre est conforme, peu de réaction du dollar.",
+   "pour_toi": "Test de l'idée USDCHF.",
+   "resultat": "+0,3 % sur le mois, conforme (3,3 % sur un an contre 3,2 % attendu). La croissance est révisée à 4,3 %. Le dollar a peu réagi.",
+   "verdict": "juste",
+   "explication": "Chiffre conforme, réaction faible : comme prévu."
+  },
+  {
+   "date": "26 nov.",
+   "heure": "23h30",
+   "evenement": "Inflation de Tokyo de novembre",
+   "devises": "JPY",
+   "attendu": "prévisions divergentes, de 2,9 à 3,1 %",
+   "avis": "Sans consensus fiable, pas de seuils chiffrés. Un chiffre fort confirmerait la hausse de taux du 18 décembre et ferait monter le yen.",
+   "resultat": "2,9 % hors produits frais (3,0 % attendu), 2,8 % au total. Le yen a été la plus faible des devises de la semaine.",
+   "verdict": "moitie",
+   "explication": "Chiffre un peu sous les attentes et yen faible : c'est cohérent, mais je n'avais pas dit dans quel sens le chiffre irait."
+  }
+ ]
+}

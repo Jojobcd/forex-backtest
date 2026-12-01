@@ -3656,5 +3656,169 @@ window.JOURNAL_DATA = {
    "suit_modele": true,
    "id": "2026-11-29-USDCHF"
   }
+ ],
+ "previsions": [
+  {
+   "semaine": "2026-11-23",
+   "titre": "Semaine du 23 au 27 novembre 2026",
+   "mis_a_jour": "2026-11-29",
+   "note": "Avis écrits le 23 novembre dans le compte rendu de la semaine, recopiés ici sans changement. Les chances en pourcentage n'étaient pas encore données à l'époque.",
+   "annonces": [
+    {
+     "date": "25 nov.",
+     "heure": "00h30",
+     "evenement": "Inflation australienne d'octobre",
+     "devises": "AUD",
+     "attendu": "pas de consensus trouvé",
+     "precedent": "4,3 % en septembre",
+     "avis": "Une inflation forte avec un chômage en hausse met la banque d'Australie dans une position difficile. Le dollar australien dépend surtout de l'emploi en ce moment.",
+     "pour_toi": "Aucune idée en cours sur le dollar australien.",
+     "resultat": "4,9 % (4,7 à 4,8 % attendu). Le dollar australien n'a monté qu'un instant, puis il est tombé à son plus bas de l'année.",
+     "verdict": "juste",
+     "explication": "Le marché a bien retenu la faiblesse de l'emploi plutôt que l'inflation."
+    },
+    {
+     "date": "25 nov.",
+     "heure": "13h30",
+     "evenement": "Inflation PCE d'octobre et croissance américaine (2e estimation)",
+     "devises": "USD",
+     "attendu": "+0,3 % sur le mois hors énergie et alimentation (une seule source)",
+     "dans_le_prix": "hausse de la Fed le 9 décembre presque certaine",
+     "avis": "Risque plutôt à la baisse pour le dollar : la hausse de décembre est déjà dans les prix, donc un chiffre faible le ferait plus reculer qu'un chiffre fort ne le ferait monter.",
+     "prevision": "Si le chiffre est conforme, peu de réaction du dollar.",
+     "pour_toi": "Test de l'idée USDCHF.",
+     "resultat": "+0,3 % sur le mois, conforme (3,3 % sur un an contre 3,2 % attendu). La croissance est révisée à 4,3 %. Le dollar a peu réagi.",
+     "verdict": "juste",
+     "explication": "Chiffre conforme, réaction faible : comme prévu."
+    },
+    {
+     "date": "26 nov.",
+     "heure": "23h30",
+     "evenement": "Inflation de Tokyo de novembre",
+     "devises": "JPY",
+     "attendu": "prévisions divergentes, de 2,9 à 3,1 %",
+     "avis": "Sans consensus fiable, pas de seuils chiffrés. Un chiffre fort confirmerait la hausse de taux du 18 décembre et ferait monter le yen.",
+     "resultat": "2,9 % hors produits frais (3,0 % attendu), 2,8 % au total. Le yen a été la plus faible des devises de la semaine.",
+     "verdict": "moitie",
+     "explication": "Chiffre un peu sous les attentes et yen faible : c'est cohérent, mais je n'avais pas dit dans quel sens le chiffre irait."
+    }
+   ],
+   "id": "2026-11-23"
+  },
+  {
+   "semaine": "2026-11-30",
+   "titre": "Semaine du 30 novembre au 4 décembre 2026",
+   "mis_a_jour": "2026-12-01",
+   "note": "Avis du Canada et de la zone euro écrits le 29 novembre ; avis de l'Australie, de la Suisse et de l'emploi américain écrits le 1er décembre au soir, avant leur publication. L'indice ISM de l'industrie américaine (1er décembre) n'avait pas d'avis écrit avant : il n'est pas jugé (résultat 55,4, au-dessus des 55 attendus).",
+   "annonces": [
+    {
+     "date": "30 nov.",
+     "heure": "13h30",
+     "evenement": "Croissance canadienne du 3e trimestre",
+     "devises": "CAD",
+     "attendu": "0,3 % sur le trimestre (estimation avancée de Statistique Canada)",
+     "avis": "Un chiffre proche de 0,3 % ferait peu réagir le dollar canadien. Un chiffre nettement plus faible ferait douter d'une hausse de la Banque du Canada le 9 décembre.",
+     "resultat": "0,5 % sur le trimestre (2,2 % en rythme annuel, environ 1,5 % attendu). Le dollar canadien a mieux résisté que les autres devises face au dollar, et les paris sur une hausse de taux en décembre se renforcent.",
+     "verdict": "moitie",
+     "explication": "Je n'avais envisagé que le cas d'un chiffre faible : il est sorti nettement plus fort."
+    },
+    {
+     "date": "1er déc.",
+     "heure": "10h00",
+     "evenement": "Inflation de la zone euro de novembre",
+     "devises": "EUR",
+     "attendu": "3,9 % et 2,6 % pour l'inflation de fond (une seule source)",
+     "precedent": "4,0 % en octobre",
+     "avis": "Les premiers chiffres français et espagnols sont plus faibles que prévu : risque plutôt à la baisse.",
+     "resultat": "3,7 % (3,9 % attendu) et 2,4 % pour l'inflation de fond (2,6 % attendu).",
+     "verdict": "juste",
+     "explication": "Le chiffre est sorti plus bas, comme le laissaient penser la France et l'Espagne. La réaction de l'euro n'a pas été vérifiée."
+    },
+    {
+     "date": "2 déc.",
+     "heure": "00h30",
+     "evenement": "Croissance australienne du 3e trimestre",
+     "devises": "AUD",
+     "attendu": "0,4 à 0,6 % sur le trimestre (deux sources)",
+     "dans_le_prix": "le marché parie sur une baisse de taux d'ici août 2027",
+     "avis": "Les investissements dans les centres de données et l'intelligence artificielle soutiennent la croissance, mais une grande partie de ce matériel est importée. En ce moment, le dollar australien réagit surtout à l'emploi : même un bon chiffre devrait peu le faire monter.",
+     "prevision": "Croissance autour de 0,5 % et peu de réaction du dollar australien.",
+     "probabilite": 55,
+     "confiance": "faible",
+     "scenarios": [
+      {
+       "si": "0,7 % ou plus",
+       "effet": "Le dollar australien monte un peu : moins de paris sur une baisse de taux en 2027."
+      },
+      {
+       "si": "Autour de 0,5 % (le consensus)",
+       "effet": "Peu de réaction."
+      },
+      {
+       "si": "0,3 % ou moins",
+       "effet": "Le dollar australien baisse : les paris sur une baisse de taux se renforcent."
+      }
+     ],
+     "pour_toi": "Aucune idée en cours sur le dollar australien : rien à faire."
+    },
+    {
+     "date": "2 déc.",
+     "heure": "matin",
+     "evenement": "Inflation suisse de novembre",
+     "devises": "CHF",
+     "attendu": "pas de consensus fiable (un seul modèle donne 1,4 %)",
+     "precedent": "1,5 % en octobre",
+     "dans_le_prix": "statu quo de la banque suisse le 10 décembre, deux hausses attendues d'ici septembre 2027",
+     "avis": "Le pétrole a baissé en novembre : l'inflation suisse devrait se stabiliser ou baisser un peu. Sans consensus fiable, je donne seulement le sens du risque, sans seuils chiffrés.",
+     "prevision": "Inflation stable ou en légère baisse.",
+     "probabilite": 60,
+     "confiance": "faible",
+     "scenarios": [
+      {
+       "si": "Nettement plus haute qu'en octobre",
+       "effet": "Le franc monte : une hausse de la banque suisse le 10 décembre devient possible. Mauvais pour USDCHF."
+      },
+      {
+       "si": "Stable ou en légère baisse",
+       "effet": "Peu de réaction."
+      },
+      {
+       "si": "Nettement plus basse",
+       "effet": "Le franc baisse un peu. Bon pour USDCHF."
+      }
+     ],
+     "pour_toi": "Petit test pour l'idée USDCHF avant la banque suisse du 10 décembre."
+    },
+    {
+     "date": "4 déc.",
+     "heure": "13h30",
+     "evenement": "Emploi américain de novembre",
+     "devises": "USD",
+     "attendu": "86 000 à 90 000 emplois (deux sources), chômage à 4,1 %",
+     "precedent": "165 000 en octobre",
+     "dans_le_prix": "hausse de la Fed le 9 décembre presque certaine",
+     "avis": "Les signaux récents sont solides : industrie au-dessus des attentes, offres d'emploi en hausse, croissance révisée à 4,3 %. Mais la hausse de décembre est déjà dans les prix : un bon chiffre ferait peu monter le dollar, un mauvais le ferait davantage baisser.",
+     "prevision": "Un chiffre au-dessus du consensus, entre 100 000 et 140 000 emplois.",
+     "probabilite": 55,
+     "confiance": "faible",
+     "scenarios": [
+      {
+       "si": "Plus de 150 000",
+       "effet": "Le dollar monte : une hausse d'un demi-point redevient possible. Bon pour USDCHF."
+      },
+      {
+       "si": "Autour de 90 000 (le consensus)",
+       "effet": "Peu de réaction."
+      },
+      {
+       "si": "Moins de 30 000",
+       "effet": "Nette baisse du dollar : la hausse du 9 décembre serait mise en doute. Mauvais pour USDCHF."
+      }
+     ],
+     "pour_toi": "C'est le test de l'idée USDCHF avant la Fed. Ne pas ajouter de position juste avant 13h30."
+    }
+   ],
+   "id": "2026-11-30"
+  }
  ]
 };
