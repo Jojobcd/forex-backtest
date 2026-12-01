@@ -143,7 +143,7 @@ th,td{{padding:6px 8px;border-bottom:1px solid var(--grid);text-align:right;whit
 <h2>Méthodologie</h2><div class="card"><ul>
 <li><b>Décision</b> au dernier jour ouvré de chaque mois, tenue un mois. Prix FRED (fixing de midi à New York).</li>
 <li><b>Anti-anticipation</b> : CPI décalé d'1 mois (3 mois pour AUD et NZD, publiés par trimestre), chômage décalé de 2 mois (3 mois après la fin du trimestre pour CHF et NZD). Taux directeurs, VIX et pétrole connus en temps réel.</li>
-<li><b>Facteurs</b> : monétaire = variation des taux directeurs sur 3 et 12 mois ; croissance = baisse du chômage sur 6 mois ; inflation = écart à la cible et accélération sur 6 mois ; différentiel = niveau du taux directeur ; risque = stress VIX par profil refuge, plus choc pétrolier par exposition. Chaque facteur en z-score entre devises, pondéré 30/20/20/15/15, puis remis sur l'échelle -5 à +5.</li>
+<li><b>Facteurs</b> : monétaire = variation des taux directeurs sur 3 et 12 mois ; croissance = baisse du chômage sur 6 mois ; inflation = écart à la cible et accélération sur 6 mois ; différentiel = niveau du taux directeur ; risque = stress VIX par profil refuge, plus choc pétrolier par exposition. Chaque facteur en z-score entre devises, pondéré 25/35/15/15/10 (poids v2 depuis le 2 décembre 2026 ; v1 : 30/20/20/15/15), puis remis sur l'échelle -5 à +5.</li>
 <li><b>Rendement</b> = variation spot + portage au taux directeur, moins coûts (1,5 bp par côté sur les paires USD, 3 bp sur les croisées, 6 bp avec NOK ou SEK).</li>
 <li><b>Aucun paramètre n'a été ajusté</b> après avoir vu les résultats. Les pondérations sont celles de ta méthode.</li></ul></div>
 

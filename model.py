@@ -17,7 +17,10 @@ OECD = dict(USD="USA", EUR="EA", GBP="GBR", JPY="JPN", CHF="CHE", AUD="AUS", NZD
 # Prix de 1 unité de devise en USD : (série FRED, inverser ?)
 FX = dict(EUR=("DEXUSEU", False), JPY=("DEXJPUS", True), GBP=("DEXUSUK", False), CHF=("DEXSZUS", True),
           AUD=("DEXUSAL", False), NZD=("DEXUSNZ", False), CAD=("DEXCAUS", True), NOK=("DEXNOUS", True), SEK=("DEXSDUS", True))
-WEIGHTS = dict(monetaire=0.30, croissance=0.20, inflation=0.20, differentiel=0.15, risque=0.15)
+# Poids v2 (02/12/2026) : plus de poids à la croissance, seul facteur rentable avant ET après 2013
+# (voir CHANGEMENTS.md et experience_poids.py). Les poids v1 restent calculés en parallèle pour comparaison.
+WEIGHTS = dict(monetaire=0.25, croissance=0.35, inflation=0.15, differentiel=0.15, risque=0.10)
+WEIGHTS_V1 = dict(monetaire=0.30, croissance=0.20, inflation=0.20, differentiel=0.15, risque=0.15)
 # Cibles d'inflation (approximation de la cible centrale)
 TARGET = dict(USD=2, EUR=2, GBP=2, JPY=2, CHF=1, AUD=2.5, NZD=2, CAD=2, NOK=2, SEK=2)
 # Délais de publication (mois) — volontairement prudents

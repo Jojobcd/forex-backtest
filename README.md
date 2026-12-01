@@ -20,33 +20,41 @@ On ne juge jamais une devise seule : on oppose la plus **forte** à la plus **fa
 Chaque mois, les 10 devises du G10 (USD, EUR, GBP, JPY, CHF, AUD, NZD, CAD, NOK, SEK)
 reçoivent un score de **-5 à +5** à partir de cinq facteurs :
 
-| Facteur | Poids | Mesure utilisée |
-|---|---|---|
-| Politique monétaire | 30 % | Variation des taux directeurs sur 3 et 12 mois |
-| Croissance et emploi | 20 % | Baisse du chômage sur 6 mois |
-| Inflation | 20 % | Écart à la cible et accélération sur 6 mois |
-| Différentiel de taux | 15 % | Niveau du taux directeur |
-| Risque et géopolitique | 15 % | Stress du VIX selon le profil refuge, choc pétrolier selon l'exposition |
+| Facteur | Poids (v2) | Avant (v1) | Mesure utilisée |
+|---|---|---|---|
+| Croissance et emploi | 35 % | 20 % | Baisse du chômage sur 6 mois |
+| Politique monétaire | 25 % | 30 % | Variation des taux directeurs sur 3 et 12 mois |
+| Inflation | 15 % | 20 % | Écart à la cible et accélération sur 6 mois |
+| Différentiel de taux | 15 % | 15 % | Niveau du taux directeur |
+| Risque et géopolitique | 10 % | 15 % | Stress du VIX selon le profil refuge, choc pétrolier selon l'exposition |
+
+Les poids ont changé le 2 décembre 2026 (voir [CHANGEMENTS.md](CHANGEMENTS.md)) : la croissance est le seul facteur
+rentable avant et après 2013. L'ancien modèle reste calculé chaque semaine pour comparer les deux en conditions réelles.
 
 Chaque facteur est normalisé entre devises (z-score en coupe transversale) : un score est toujours **relatif** aux autres.
 
 ## Résultats
 
-Décisions mensuelles de janvier 2000 à août 2026, nettes de coûts de transaction, portage inclus.
+Décisions mensuelles de janvier 2000 à octobre 2026, nettes de coûts de transaction, portage inclus.
 
 | Stratégie | Mois gagnants | Sharpe | Drawdown max | Sharpe 2013-2026 |
 |---|---|---|---|---|
-| Panier 3 devises fortes contre 3 faibles | 56,9 % | 0,36 | -14 % | 0,11 |
-| Paire la plus forte contre la plus faible | 54,7 % | 0,28 | -24 % | 0,05 |
-| Repère : portage pur (taux seuls) | 60,0 % | 0,41 | -35 % | 0,28 |
+| Panier 3 devises fortes contre 3 faibles (poids v2) | 58,3 % | 0,59 | -11 % | 0,49 |
+| Panier 3 devises fortes contre 3 faibles (poids v1, ancien) | 57,0 % | 0,36 | -14 % | 0,11 |
+| Paire la plus forte contre la plus faible (poids v2) | 54,8 % | 0,34 | -25 % | 0,42 |
+| Repère : portage pur (taux seuls) | 60,1 % | 0,42 | -35 % | 0,29 |
+
+> **Prudence sur les poids v2.** Ils ont été choisis en sachant que la croissance avait bien marché sur toute la période :
+> les chiffres v2 sont donc flatteurs. Le test sans regard sur l'avenir (`experience_poids.py`, poids recalculés chaque
+> année sur le seul passé) donne 0,29 sur 2013-2026 contre 0,12 pour v1. C'est l'ordre de grandeur réaliste du gain.
 
 **Ce que montrent les tests :**
 
-- **Le signal n'est pas dû au hasard.** Sur 500 classements de devises tirés au sort, seuls 1 % font aussi bien (p = 0,01).
-- **L'écart de score compte.** Toutes paires confondues, le taux de réussite passe de 50,6 % quand l'écart est inférieur à 1 point à 55,7 % au-delà de 5 points.
-- **L'emploi est le meilleur facteur.** Seul, il atteint un Sharpe de 0,57, stable avant et après 2013. Les décisions de taux, déjà anticipées par le marché, n'apportent presque rien seules.
-- **La méthode protège mieux que le portage.** En 2008, elle perd beaucoup moins, avec un drawdown de -14 % contre -35 %.
-- **L'avantage s'est nettement réduit depuis 2013.** C'est un filtre utile pour choisir ses paires, pas une stratégie autonome.
+- **Le signal n'est pas dû au hasard.** Aucun des 500 classements de devises tirés au sort ne fait aussi bien (p < 0,01).
+- **L'écart de score compte.** Toutes paires confondues, le taux de réussite passe de 49,3 % quand l'écart est inférieur à 1 point à 55,8 % au-delà de 5 points.
+- **L'emploi est le meilleur facteur.** Seul, il atteint un Sharpe de 0,60, stable avant et après 2013. Les décisions de taux, déjà anticipées par le marché, n'apportent presque rien seules. C'est la raison des poids v2.
+- **La méthode protège mieux que le portage.** Sa pire baisse est de -11 % (v2), contre -35 % pour le portage pur.
+- **Avec les anciens poids, l'avantage s'était nettement réduit depuis 2013** (0,11). Les poids v2 corrigent en partie ce point, mais le gain réel reste à confirmer en conditions réelles. C'est un filtre utile pour choisir ses paires, pas une stratégie autonome.
 
 Le rapport complet est dans `results/rapport_backtest.html` : courbes de capital, détail des 45 paires, résultats par régime de marché et par année.
 

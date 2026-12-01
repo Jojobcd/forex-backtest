@@ -28,6 +28,8 @@ def main(path, as_json=False):
     clipped = raw.clip(-MAX_DELTA, MAX_DELTA)
     mean = clipped.mean()
     final = (base + clipped - mean).clip(-5, 5).round(2)
+    S1, _ = model.scores(d, weights=model.WEIGHTS_V1)            # ancien modèle (poids v1), suivi en parallèle
+    final_v1 = (S1.loc[model.derniere_decision(S1)] + clipped - mean).clip(-5, 5).round(2)
     hist = pd.read_csv(ROOT / "results" / "toutes_les_paires.csv").set_index("paire")
     rows = []
     for a in model.CCY:
@@ -45,6 +47,7 @@ def main(path, as_json=False):
                devises=[dict(devise=c, modele=round(float(base[c]), 2), delta=round(float(clipped[c] - mean), 2),
                              score=float(final[c]), raison=adj["ajustements"].get(c, {}).get("raison", ""))
                         for c in final.sort_values(ascending=False).index],
+               ancien_modele={c: float(final_v1[c]) for c in final_v1.sort_values(ascending=False).index},
                candidats=[r for r in rows if r["ecart"] >= 3 and r["fiable"]],
                ecart_3_non_fiables=[r for r in rows if r["ecart"] >= 3 and not r["fiable"]])
     if as_json:
@@ -61,6 +64,8 @@ def main(path, as_json=False):
         print(f"  {r['sens']:5s} {r['paire']}  écart {r['ecart']:.1f}  Sharpe {r['sharpe']} / 2013+ {r['sharpe_2013']}")
     print("\nÉcart >= 3 mais paire peu fiable (à éviter sauf raison forte) :")
     print("  " + ", ".join(f"{r['sens']} {r['paire']} ({r['ecart']:.1f})" for r in out["ecart_3_non_fiables"]))
+    print("\nAncien modèle (poids v1 30/20/20/15/15, mêmes ajustements), pour comparaison :")
+    print("  " + "  ".join(f"{c} {v:+.2f}" for c, v in out["ancien_modele"].items()))
     return out
 
 

@@ -113,7 +113,12 @@ PRIORITÉ DES SOURCES (01/12/2026) :
 ## Étape 3 — Scores et classement
 
 Pour chaque devise, score de -5 à +5 :
-politique monétaire 30 %, croissance/emploi 20 %, inflation 20 %, différentiel de taux 15 %, géopolitique/risque 15 %.
+croissance/emploi 35 %, politique monétaire 25 %, inflation 15 %, différentiel de taux 15 %, géopolitique/risque 10 %
+(poids v2 depuis le 02/12/2026, décidés avec l'utilisateur ; v1 : 30/20/20/15/15).
+SUIVI EN PARALLÈLE : `scores_ajustes.py` affiche aussi l'ancien modèle (v1) avec les mêmes ajustements. Dans chaque
+analyse, ajouter une ligne au résumé : « Ancien modèle : … » avec les écarts des idées retenues selon v1, pour pouvoir
+comparer les deux en conditions réelles. Bilan de la comparaison prévu en mars-juin 2027 : si v2 déçoit, le proposer
+à l'utilisateur (revenir à v1 = une ligne dans model.py).
 Pars du score du modèle, puis ajuste avec ce que le modèle ne voit pas encore : changements de ton,
 discours, données publiées après celles du modèle, guerre, droits de douane.
 

@@ -1,0 +1,45 @@
+{
+ "date": "2026-12-02",
+ "ajustements": {
+  "USD": {
+   "delta": 0.5,
+   "raison": "L'industrie américaine reste solide en novembre (indice ISM 55,4, au-dessus des 55 attendus). Une hausse de la Fed le 9 décembre est presque entièrement dans le prix. Emploi de novembre vendredi."
+  },
+  "EUR": {
+   "delta": -0.2,
+   "raison": "L'inflation de la zone euro ralentit plus que prévu en novembre (3,7 % contre 3,9 %, inflation de fond 2,4 % contre 2,6 %). Une hausse de la BCE le 17 décembre reste attendue, mais elle devient moins certaine."
+  },
+  "GBP": {
+   "delta": 0.3,
+   "raison": "Taux à 4 % et ventes au détail solides, mais l'inflation est sous la prévision de la Banque d'Angleterre."
+  },
+  "JPY": {
+   "delta": 0.2,
+   "raison": "L'inflation de Tokyo monte à 2,9 % hors produits frais, son plus haut depuis 16 mois, mais un peu sous les 3 % attendus. Le yen a été la plus faible des devises cette semaine, près de 160 pour un dollar. Une hausse de taux le 18 décembre reste très attendue."
+  },
+  "CHF": {
+   "delta": 0.4,
+   "raison": "Le franc a profité d'une journée de forte peur sur les marchés. Le modèle, arrêté à fin octobre, ne voit pas encore la chute des valeurs technologiques."
+  },
+  "AUD": {
+   "delta": -0.8,
+   "raison": "Chômage à 4,9 % et inflation à 4,9 % : la banque d'Australie est coincée. Le dollar australien a un peu rebondi cette semaine après son plus bas de l'année."
+  },
+  "NZD": {
+   "delta": -0.2,
+   "raison": "Chômage élevé, mais une hausse de taux reste possible le 9 décembre."
+  },
+  "CAD": {
+   "delta": -0.3,
+   "raison": "La croissance canadienne du 3e trimestre surprend en hausse (0,5 % sur le trimestre, 2,2 % en rythme annuel) : les paris sur une hausse de la Banque du Canada le 9 décembre se renforcent. L'emploi reste faible."
+  },
+  "NOK": {
+   "delta": -0.3,
+   "raison": "Le pétrole Brent remonte vers 96 dollars (première hausse hebdomadaire en quatre semaines) : de nouvelles mines ont touché des pétroliers près d'Ormuz, où le trafic reste très faible."
+  },
+  "SEK": {
+   "delta": -0.3,
+   "raison": "La couronne suédoise est la plus faible des dix devises cette année et souffre quand les marchés ont peur."
+  }
+ }
+}

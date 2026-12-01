@@ -3201,6 +3201,184 @@ window.JOURNAL_DATA = {
     }
    ],
    "id": "2026-11-29"
+  },
+  {
+   "date": "2026-12-02",
+   "titre": "Mise à jour du 2 décembre 2026 : nouvelle méthode",
+   "en_bref": "Changement de méthode : la croissance et l'emploi pèsent désormais 35 % de la note de chaque devise, contre 20 % avant. C'est le seul critère qui a marché sur toute la période testée. La livre monte à la deuxième place, le dollar australien recule. Les deux idées ne changent pas : USDCHF et GBPSEK.",
+   "resume": [
+    "Nouvelle méthode (2 décembre 2026) : croissance et emploi 35 %, banque centrale 25 %, inflation 15 %, écart de taux 15 %, contexte mondial 10 %. Avant : 20 / 30 / 20 / 15 / 15.",
+    "Pourquoi : sur 2000-2026, la croissance est le seul critère qui a fonctionné avant comme après 2013. Le gain attendu est modéré, pas spectaculaire : l'ancienne méthode reste calculée chaque semaine pour comparer les deux.",
+    "Ancien modèle, pour comparaison : USDCHF à 5,2 points (nouveau : 4,8), GBPSEK à 5,2 points (nouveau : 6,3).",
+    "Fait : la croissance canadienne du 3e trimestre atteint 0,5 % sur le trimestre (2,2 % en rythme annuel), au-dessus des attentes.",
+    "Fait : l'inflation de la zone euro ralentit à 3,7 % en novembre (3,9 % attendu), et à 2,4 % pour l'inflation de fond.",
+    "Fait : l'industrie américaine reste solide (indice ISM 55,4, au-dessus des 55 attendus).",
+    "À surveiller : vendre AUDUSD (dollar australien contre dollar américain) atteint tout juste le seuil de 3 points avec la nouvelle méthode. Ce n'est pas encore une idée : elle doublerait aussi le pari sur le dollar avec USDCHF.",
+    "Scénarios : tensions qui durent (50 %), détente et pétrole plus bas (25 %), escalade avec l'Iran (25 %)."
+   ],
+   "confiance": "moyen",
+   "classement": [
+    {
+     "devise": "USD",
+     "score": 2.7,
+     "modele": 2.17,
+     "pourquoi": "Croissance forte (4,3 % au 3e trimestre) et inflation élevée : une hausse de la Fed le 9 décembre est presque certaine."
+    },
+    {
+     "devise": "GBP",
+     "score": 2.0,
+     "modele": 1.6,
+     "pourquoi": "Taux à 4 %, chômage en baisse et ventes au détail solides : avec la nouvelle méthode, la livre passe deuxième."
+    },
+    {
+     "devise": "CAD",
+     "score": 1.4,
+     "modele": 1.62,
+     "pourquoi": "La croissance du 3e trimestre surprend en hausse : une hausse de la Banque du Canada le 9 décembre devient plus probable. L'emploi reste faible."
+    },
+    {
+     "devise": "NOK",
+     "score": 0.9,
+     "modele": 1.18,
+     "pourquoi": "Taux élevé (4,50 %) et pétrole qui remonte vers 96 dollars."
+    },
+    {
+     "devise": "JPY",
+     "score": 0.5,
+     "modele": 0.26,
+     "pourquoi": "L'inflation de Tokyo est au plus haut depuis 16 mois et une hausse de taux en décembre est attendue, mais le yen reste près de 160 pour un dollar."
+    },
+    {
+     "devise": "EUR",
+     "score": 0.3,
+     "modele": 0.48,
+     "pourquoi": "L'inflation ralentit plus que prévu en novembre (3,7 %) : la hausse de la BCE du 17 décembre devient moins certaine."
+    },
+    {
+     "devise": "AUD",
+     "score": -0.3,
+     "modele": 0.44,
+     "pourquoi": "Le chômage (4,9 %) pèse désormais plus lourd dans la note : le dollar australien passe dans la moitié basse du classement."
+    },
+    {
+     "devise": "NZD",
+     "score": -1.3,
+     "modele": -1.18,
+     "pourquoi": "Chômage élevé ; décision de la banque centrale le 9 décembre."
+    },
+    {
+     "devise": "CHF",
+     "score": -2.0,
+     "modele": -2.52,
+     "pourquoi": "Taux à 0 %, le plus bas des dix pays, mais le franc sert de refuge quand les marchés ont peur."
+    },
+    {
+     "devise": "SEK",
+     "score": -4.3,
+     "modele": -4.06,
+     "pourquoi": "Taux bas, inflation très faible : la plus faible des dix devises cette année."
+    }
+   ],
+   "calendrier": [
+    {
+     "date": "2-3 déc.",
+     "evenement": "Croissance australienne, inflation suisse (dates et consensus à confirmer)",
+     "devises": "AUD, CHF"
+    },
+    {
+     "date": "4 déc. 13h30",
+     "evenement": "Emploi américain de novembre (environ 90 000 attendus)",
+     "devises": "USD"
+    },
+    {
+     "date": "9 déc.",
+     "evenement": "Fed (hausse attendue), Banque du Canada, banque de Nouvelle-Zélande",
+     "devises": "USD, CAD, NZD"
+    },
+    {
+     "date": "10 déc.",
+     "evenement": "Banque nationale suisse",
+     "devises": "CHF"
+    },
+    {
+     "date": "17-18 déc.",
+     "evenement": "BCE et Banque d'Angleterre le 17, Banque du Japon le 18",
+     "devises": "EUR, GBP, JPY"
+    },
+    {
+     "date": "En continu",
+     "evenement": "Détroit d'Ormuz, valeurs technologiques, intervention possible du Japon vers 160 yens",
+     "devises": "NOK, CAD, CHF, JPY"
+    }
+   ],
+   "sources": [
+    {
+     "titre": "BNN Bloomberg : croissance canadienne du 3e trimestre",
+     "url": "https://www.bnnbloomberg.ca/business/economics/2026/11/30/economy-grew-22-annualized-in-q3-despite-september-decline-statcan/",
+     "date": "30/11/2026"
+    },
+    {
+     "titre": "Investing.com : inflation de la zone euro à 3,7 %",
+     "url": "https://in.investing.com/news/economic-indicators/euro-zone-inflation-slows-to-37-in-november-core-eases-to-24-5732051",
+     "date": "01/12/2026"
+    },
+    {
+     "titre": "MLQ : indice ISM de l'industrie à 55,4",
+     "url": "https://mlq.ai/news/ism-manufacturing-pmi-slips-to-554-as-the-prices-index-drops-5-points/",
+     "date": "01/12/2026"
+    },
+    {
+     "titre": "Historique des changements de méthode",
+     "url": "https://github.com/Jojobcd/forex-backtest/blob/main/CHANGEMENTS.md",
+     "date": "02/12/2026"
+    },
+    {
+     "titre": "InvestingLive : l'inflation de Tokyo au plus haut depuis 16 mois",
+     "url": "https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/",
+     "date": "27/11/2026"
+    },
+    {
+     "titre": "Babypips : bilan de la semaine du 23 au 27 novembre",
+     "url": "https://www.babypips.com/analysis/forex-weekly-recap-aussie-cpi-us-pce-gdp-major-currencies-november-23-27-2026",
+     "date": "27/11/2026"
+    },
+    {
+     "titre": "Finwire : bilan de la semaine",
+     "url": "https://finwire.io/news/forex-news/premium-weekly-recap-nov-23-to-27-2026",
+     "date": "27/11/2026"
+    },
+    {
+     "titre": "CNBC : mines près d'Ormuz",
+     "url": "https://www.cnbc.com/amp/2026/11/26/oil-wti-brent-hormuz-iran-saudi-arabia.html",
+     "date": "26/11/2026"
+    },
+    {
+     "titre": "Pomegra : deux pétroliers touchés, Brent vers 96 dollars",
+     "url": "https://pomegra.io/news/hormuz-mines-iran-says-two-tankers-hit-brent-near-96",
+     "date": "27/11/2026"
+    },
+    {
+     "titre": "Straits.live : état du détroit d'Ormuz",
+     "url": "https://straits.live/",
+     "date": "29/11/2026"
+    },
+    {
+     "titre": "FXTribune : emploi américain et inflation de la zone euro",
+     "url": "https://fxtribune.com/news/us-jobs-report-euro-inflation-week-ahead",
+     "date": "11/2026"
+    },
+    {
+     "titre": "ActionForex : la semaine à venir",
+     "url": "https://www.actionforex.com/contributors/fundamental-analysis/662125-economics-week-ahead-35/",
+     "date": "11/2026"
+    },
+    {
+     "titre": "Refdesk : croissance canadienne le 30 novembre",
+     "url": "https://refdesk.ca/blog/gdp-november-30-jobs-december-4-bank-of-canada-december-9-week-ahead-households-guide",
+     "date": "11/2026"
+    }
+   ],
+   "id": "2026-12-02"
   }
  ],
  "idees": [
@@ -3633,7 +3811,7 @@ window.JOURNAL_DATA = {
    "cree_le": "2026-11-29T10:00:00Z",
    "analyse_id": "2026-11-29",
    "paire": "GBPSEK",
-   "ecart": 5.22,
+   "ecart": 6.26,
    "statut": "idee",
    "source": "analyse",
    "suit_modele": true,
@@ -3650,7 +3828,7 @@ window.JOURNAL_DATA = {
    "cree_le": "2026-11-29T10:00:00Z",
    "analyse_id": "2026-11-29",
    "paire": "USDCHF",
-   "ecart": 5.2,
+   "ecart": 4.79,
    "statut": "idee",
    "source": "analyse",
    "suit_modele": true,
