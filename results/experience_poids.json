@@ -1,0 +1,254 @@
+{
+ "periode": [
+  "2000-01",
+  "2026-09"
+ ],
+ "coupure": "2012-12",
+ "resultats": [
+  {
+   "nom": "Actuel (30/20/20/15/15)",
+   "poids": {
+    "monetaire": 0.3,
+    "croissance": 0.2,
+    "inflation": 0.2,
+    "differentiel": 0.15,
+    "risque": 0.15
+   },
+   "choisi_sur": "fixé à l'avance",
+   "sharpe_2000_2012": 0.563432314013216,
+   "sharpe_2013_2026": 0.12033263542228695,
+   "sharpe_total": 0.3661437641267371,
+   "reussite_2013_2026": 0.5636363636363636,
+   "pire_baisse_2013_2026": -0.12877483959690628,
+   "t_vs_actuel_2013_2026": null
+  },
+  {
+   "nom": "Poids égaux (20 % chacun)",
+   "poids": {
+    "monetaire": 0.2,
+    "croissance": 0.2,
+    "inflation": 0.2,
+    "differentiel": 0.2,
+    "risque": 0.2
+   },
+   "choisi_sur": "fixé à l'avance",
+   "sharpe_2000_2012": 0.6206346448028439,
+   "sharpe_2013_2026": 0.17329992582909118,
+   "sharpe_total": 0.41895957577579823,
+   "reussite_2013_2026": 0.5878787878787879,
+   "pire_baisse_2013_2026": -0.16039554800087563,
+   "t_vs_actuel_2013_2026": 0.39590337989227037
+  },
+  {
+   "nom": "Croissance renforcée (20/40/15/15/10)",
+   "poids": {
+    "monetaire": 0.2,
+    "croissance": 0.4,
+    "inflation": 0.15,
+    "differentiel": 0.15,
+    "risque": 0.1
+   },
+   "choisi_sur": "fixé à l'avance",
+   "sharpe_2000_2012": 0.6570859319100184,
+   "sharpe_2013_2026": 0.5233510718513303,
+   "sharpe_total": 0.589025584996169,
+   "reussite_2013_2026": 0.5696969696969697,
+   "pire_baisse_2013_2026": -0.10659711910889635,
+   "t_vs_actuel_2013_2026": 1.951475067555075
+  },
+  {
+   "nom": "Chômage seul (croissance 100 %)",
+   "poids": {
+    "monetaire": 0.0,
+    "croissance": 1.0,
+    "inflation": 0.0,
+    "differentiel": 0.0,
+    "risque": 0.0
+   },
+   "choisi_sur": "fixé à l'avance",
+   "sharpe_2000_2012": 0.6004674875033561,
+   "sharpe_2013_2026": 0.6292307343126802,
+   "sharpe_total": 0.6039428417211526,
+   "reussite_2013_2026": 0.5454545454545454,
+   "pire_baisse_2013_2026": -0.09294275342819347,
+   "t_vs_actuel_2013_2026": 1.4694535986970398
+  },
+  {
+   "nom": "Meilleurs poids de 2000-2012",
+   "poids": {
+    "monetaire": 0.0,
+    "croissance": 0.0,
+    "inflation": 0.3,
+    "differentiel": 0.4,
+    "risque": 0.3
+   },
+   "choisi_sur": "2000-2012 (1 001 combinaisons)",
+   "sharpe_2000_2012": 0.9158364432699178,
+   "sharpe_2013_2026": -0.17769817910578378,
+   "sharpe_total": 0.4269952083153338,
+   "reussite_2013_2026": 0.5151515151515151,
+   "pire_baisse_2013_2026": -0.21562427235162662,
+   "t_vs_actuel_2013_2026": -1.0251892952639252
+  },
+  {
+   "nom": "Réoptimisé chaque année (réaliste)",
+   "poids": null,
+   "choisi_sur": "tout le passé, chaque année",
+   "sharpe_2000_2012": null,
+   "sharpe_2013_2026": 0.2911998064979669,
+   "sharpe_total": null,
+   "reussite_2013_2026": 0.5575757575757576,
+   "pire_baisse_2013_2026": -0.13779946457727288,
+   "t_vs_actuel_2013_2026": 0.6091201089785531
+  }
+ ],
+ "poids_par_annee": [
+  {
+   "annee": 2013,
+   "poids": {
+    "monetaire": 0.0,
+    "croissance": 0.0,
+    "inflation": 0.3,
+    "differentiel": 0.4,
+    "risque": 0.3
+   }
+  },
+  {
+   "annee": 2014,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.5,
+    "inflation": 0.2,
+    "differentiel": 0.1,
+    "risque": 0.1
+   }
+  },
+  {
+   "annee": 2015,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.6,
+    "inflation": 0.1,
+    "differentiel": 0.1,
+    "risque": 0.1
+   }
+  },
+  {
+   "annee": 2016,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.6,
+    "inflation": 0.1,
+    "differentiel": 0.1,
+    "risque": 0.1
+   }
+  },
+  {
+   "annee": 2017,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.6,
+    "inflation": 0.1,
+    "differentiel": 0.1,
+    "risque": 0.1
+   }
+  },
+  {
+   "annee": 2018,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.7,
+    "inflation": 0.1,
+    "differentiel": 0.1,
+    "risque": 0.0
+   }
+  },
+  {
+   "annee": 2019,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.7,
+    "inflation": 0.1,
+    "differentiel": 0.1,
+    "risque": 0.0
+   }
+  },
+  {
+   "annee": 2020,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.7,
+    "inflation": 0.1,
+    "differentiel": 0.1,
+    "risque": 0.0
+   }
+  },
+  {
+   "annee": 2021,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.5,
+    "inflation": 0.2,
+    "differentiel": 0.1,
+    "risque": 0.1
+   }
+  },
+  {
+   "annee": 2022,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.5,
+    "inflation": 0.2,
+    "differentiel": 0.1,
+    "risque": 0.1
+   }
+  },
+  {
+   "annee": 2023,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.5,
+    "inflation": 0.2,
+    "differentiel": 0.1,
+    "risque": 0.1
+   }
+  },
+  {
+   "annee": 2024,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.7,
+    "inflation": 0.1,
+    "differentiel": 0.1,
+    "risque": 0.0
+   }
+  },
+  {
+   "annee": 2025,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.7,
+    "inflation": 0.1,
+    "differentiel": 0.1,
+    "risque": 0.0
+   }
+  },
+  {
+   "annee": 2026,
+   "poids": {
+    "monetaire": 0.1,
+    "croissance": 0.7,
+    "inflation": 0.1,
+    "differentiel": 0.1,
+    "risque": 0.0
+   }
+  }
+ ],
+ "top20_2000_2012": {
+  "sharpe_2000_2012_moyen": 0.8028982614149358,
+  "sharpe_2013_2026_moyen": 0.15282453707055546,
+  "sharpe_2013_2026_min": -0.248781936349531,
+  "sharpe_2013_2026_max": 0.4991152270614025
+ },
+ "correlation_classement": 0.5470734534926152
+}
