@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forex G10 — force relative</title>
+<meta name="description" content="Journal d'analyses Forex G10 et backtest de la méthode de force relative des devises, par N'Dri Jaurès.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Sora:wght@600;700&display=swap">
+<style>
+:root{--bg:#f7f5f0;--card:#fffdf8;--fg:#1d1d1b;--mut:#66645e;--line:#e2ded4;--acc:#1f5f5b}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151514;--card:#1e1d1b;--fg:#ecebe6;--mut:#a09e96;--line:#34322e;--acc:#7cc4bd}}
+:root[data-theme="dark"]{--bg:#151514;--card:#1e1d1b;--fg:#ecebe6;--mut:#a09e96;--line:#34322e;--acc:#7cc4bd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 16px 64px}
+h1{font:700 2rem/1.2 Sora,system-ui,sans-serif;margin:0 0 8px}
+.lead{color:var(--mut);margin:0 0 32px}
+.grid{display:grid;gap:16px}
+a.card{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;color:inherit;text-decoration:none;transition:border-color .15s}
+a.card:hover,a.card:focus-visible{border-color:var(--acc);outline:none}
+a.card h2{font:600 1.15rem/1.3 Sora,system-ui,sans-serif;margin:0 0 6px;color:var(--acc)}
+a.card p{margin:0;color:var(--mut)}
+.note{margin-top:32px;padding-top:20px;border-top:1px solid var(--line);color:var(--mut);font-size:.95rem}
+.note strong{color:var(--fg)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Forex G10 — force relative</h1>
+  <p class="lead">Chaque semaine, les dix grandes devises sont classées de la plus forte à la plus faible
+  (taux d'intérêt, croissance, inflation, risque). On oppose ensuite la plus forte à la plus faible.</p>
+
+  <div class="grid">
+    <a class="card" href="journal/Journal%20Forex.html">
+      <h2>Le journal</h2>
+      <p>La dernière analyse, le classement des devises, les idées de la semaine et leur historique. Écrit pour être compris sans être trader.</p>
+    </a>
+    <a class="card" href="results/rapport_backtest.html">
+      <h2>Le backtest 2000-2026</h2>
+      <p>Ce qu'aurait donné la méthode sur 26 ans : mois gagnants, pires baisses, paires qui marchent et celles à éviter.</p>
+    </a>
+    <a class="card" href="results/rapport_ml.html">
+      <h2>L'expérience LSTM</h2>
+      <p>Un réseau de neurones et d'autres méthodes d'apprentissage font-ils mieux que les règles ? Réponse honnête : non.</p>
+    </a>
+    <a class="card" href="https://github.com/Jojobcd/forex-backtest">
+      <h2>Le code source</h2>
+      <p>Tout le projet sur GitHub : données, modèle, backtest et méthode.</p>
+    </a>
+  </div>
+
+  <p class="note"><strong>Tes trades restent chez toi.</strong> Ce que tu notes dans le journal est enregistré uniquement
+  dans ton navigateur : personne d'autre ne le voit. Pense au bouton « Télécharger une sauvegarde ».<br><br>
+  <strong>Ce n'est pas un conseil financier.</strong> Ce sont des analyses personnelles, avec leurs erreurs, qui sont notées et corrigées au fil des semaines.
+  Projet de N'Dri Jaurès.</p>
+</main>
+</body>
+</html>

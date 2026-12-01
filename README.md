@@ -10,6 +10,8 @@ Ce projet transforme une méthode d'analyse fondamentale en règles chiffrées,
 puis la teste sur **26 ans de données (2000-2026)** et **45 paires de devises**,
 sans utiliser d'information qui n'était pas encore publiée à la date de chaque décision.
 
+**En ligne : [jojobcd.github.io/forex-backtest](https://jojobcd.github.io/forex-backtest/)** (journal, backtest et expérience LSTM).
+
 ---
 
 ## Le principe
