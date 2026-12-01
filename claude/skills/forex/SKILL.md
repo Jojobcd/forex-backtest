@@ -99,6 +99,17 @@ un score pour une décision de taux : elle passe par ce fichier, pour que le mod
    Un chiffre déjà sorti n'apparaît jamais dans « À surveiller » : il est intégré comme FAIT dans l'analyse et les scores.
    Dans le journal, retirer du calendrier de la dernière analyse tout événement dont la date est passée ou qui est publié.
 
+PRIORITÉ DES SOURCES (01/12/2026) :
+- Chiffre publié : 1) site officiel du pays ou de la banque centrale (BLS, BEA, ONS, Eurostat, Statistique Canada, ABS,
+  Stats NZ, SCB, SSB, OFS suisse, e-Stat Japon, sites des banques centrales) ; 2) agence ou média reconnu (CNBC, AP,
+  Bloomberg cité par un média) ; 3) sites spécialisés (FXStreet, InvestingLive, Babypips). Jamais un site douteux seul
+  (pages générées automatiquement, dates incohérentes, chiffres qui contredisent les autres).
+- Consensus : deux sources qui concordent (leçon 8), en privilégiant les calendriers (Forex Factory, Investing.com,
+  Trading Economics). Sinon, le dire et ne pas faire de seuils chiffrés.
+- Ce que le marché a intégré : CME FedWatch et probabilités publiées par les marchés, plutôt qu'un article qui les cite.
+- Géopolitique et pétrole : un outil de suivi dédié (trafic du détroit d'Ormuz par exemple) plutôt qu'un article (leçon 3).
+- Dans le compte rendu, signaler quand un chiffre important ne repose que sur une source de niveau 3.
+
 ## Étape 3 — Scores et classement
 
 Pour chaque devise, score de -5 à +5 :
